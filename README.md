@@ -19,7 +19,7 @@ I am an independent researcher interested in astronomy, astrophysics, cosmology,
 A proposed theoretical model exploring solar shadow geometry and nodal motion.
 
 - Research Website (https://kisrofoundation.github.io/RK-DSSM/)
-- "Research Paper — Zenodo DOI" (https://doi.org/10.5281/zenodo.25203474)
+- Research Paper — Zenodo DOI (https://doi.org/10.5281/zenodo.25203474)
 - GitHub Repository (https://github.com/kisrofoundation/RK-DSSM)
 
 2. Dilaso Spiral Wave Force (DSWF)
