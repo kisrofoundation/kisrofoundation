@@ -26,9 +26,14 @@ A proposed theoretical model exploring solar shadow geometry and nodal motion.
 
 A proposed theoretical hypothesis exploring spiral-wave interactions in planetary and celestial systems.
 
-3. Other Research
+🔬 Selected Research Repositories
 
-My GitHub repositories also include independent theoretical studies on planetary dynamics, lunar nodes, cosmology and related topics.
+1. "Shadow Planet Nodal Dynamics" (https://github.com/kisrofoundation/Shadow_Planet_Nodal_Dynamics)
+2. "Cosmological Bhagwad Gita" (https://github.com/kisrofoundation/Cosmological-Bhagwad-Gita-)
+3. "A Wave Rotational Hypothesis" (https://github.com/kisrofoundation/A-Wave-Rotational-Hypothesis-)
+4. "Beyond Gravity" (https://github.com/kisrofoundation/Beyond-Gravity-)
+5. "Beyond Gravity 2" (https://github.com/kisrofoundation/Beyond-Gravity-2)
+6. "Dilaso Spiral Wave Force" (https://github.com/kisrofoundation/Dilaso-Spiral-Wave-Force)
 
 🏛️ Kisro Foundation
 
