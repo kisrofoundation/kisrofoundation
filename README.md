@@ -18,9 +18,9 @@ I am an independent researcher interested in astronomy, astrophysics, cosmology,
 
 A proposed theoretical model exploring solar shadow geometry and nodal motion.
 
-- "Research Website" (https://kisrofoundation.github.io/RK-DSSM/)
+- Research Website (https://kisrofoundation.github.io/RK-DSSM/)
 - "Research Paper — Zenodo DOI" (https://doi.org/10.5281/zenodo.25203474)
-- "GitHub Repository" (https://github.com/kisrofoundation/RK-DSSM)
+- GitHub Repository (https://github.com/kisrofoundation/RK-DSSM)
 
 2. Dilaso Spiral Wave Force (DSWF)
 
@@ -38,13 +38,13 @@ Kisro Foundation is an independent research initiative established to explore an
 
 Research papers and related materials are shared through GitHub and Zenodo.
 
-"Explore my GitHub repositories" (https://github.com/kisrofoundation?tab=repositories)
+Explore my GitHub repositories  (https://github.com/kisrofoundation?tab=repositories)
 
 🤝 Connect With Me
 
 - Email: kisrofoundation@gmail.com
 - Research Website: https://kisrofoundation.github.io/RK-DSSM/
-- YouTube: "@kisrospacescientist" (https://www.youtube.com/@kisrospacescientist)
+- YouTube: @kisrospacescientist  (https://www.youtube.com/@kisrospacescientist)
 - GitHub: https://github.com/kisrofoundation
 
 ---
