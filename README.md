@@ -49,6 +49,7 @@ Explore my GitHub repositories  (https://github.com/kisrofoundation?tab=reposito
 
 - Email: kisrofoundation@gmail.com
 - LinkedIn: https://www.linkedin.com/in/dineshkumar-lalgi-1884293a/
+- ORCID: https://orcid.org/0009-0008-4799-8863
 - Research Website: https://kisrofoundation.github.io/RK-DSSM/
 - YouTube: @kisrospacescientist  (https://www.youtube.com/@kisrospacescientist)
 - GitHub: https://github.com/kisrofoundation
